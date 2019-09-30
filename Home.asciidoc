@@ -46,3 +46,14 @@ Proposals can start out rough.  Be aware:
 
  - they eventually need to become detailed enough to implement
  - someone may even try implementing it and as you questions
+
+### External Links
+
+Links to your blog are not suitable proposals.  For Intellectual Property and Patent reasons, you must copy/paste the entire contents into the issue to clearly signify it is being offered under the Eclipse Contributor Agreement.
+
+Please consider the following legal issues you're introducing when you submit links as a proposal:
+
+ - The phrase "this is my idea <link>" can just as easily mean "you've been notified you're infringing on my idea" as it can mean "I offer this idea for inclusion."
+ - Your blog or the platform that hosts your blog has its own licensing.  You are likely the only one with authority to change it.  No one else but you has the legal authority to copy from your blog and paste into a spec.
+
+Proposals that are links will be rejected.
