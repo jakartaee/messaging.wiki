@@ -8,8 +8,10 @@ Often times when we imagine a problem we can think of several ways to solve it. 
 
 Congratulations, you've executed a mini-specification exercise alone, start to finish.  The same process must happen with everyone included, start to finish.  For this reason, we ask:
 
- - Submit your problem as a github issue labeled `use case`.  Be detailed on what issue you think needs a solution.
- - Submit your solution as a github issue labeled `proposal`.  You may submit zero or many proposals.
+ * Submit your problem as a github issue labeled `use case`.  Be detailed on what issue you think needs a solution.
+ * Submit your solution
+ ** as a github issue labeled `proposal`.  You may submit zero or many proposals.
+ ** or as one or more pull requests to the https://github.com/eclipse-ee4j/jms-propsals repository. See instructions in  link:The-Proposals-repository[The Proposals repository] page
 
 Here is the workflow that split enables:
 
